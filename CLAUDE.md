@@ -23,4 +23,16 @@ This file is public. Do not put anything private in it.
 
 ## Design
 
-Not chosen yet. Ravin decides after seeing real options.
+Approved by Ravin on 27 December 2026. Do not change the look without asking.
+
+- One page. Warm colours, rounded tiles, Outfit typeface. Name and one line first, photo beside it.
+- Photo background "Chip": the photo sits in a dark chip with circuit lines running out and small moving signals.
+- Sections in order: A little about me, Curious about, Buckspense, Certifications, Away from work, Let’s talk.
+- Colours: page #fdeee5, ink #3b1d12, orange #c4400f, blue #d3e3ef, peach #f9d3be, chip background #f6c3a8.
+- Tone: positive, first person, plain words. No CV-style lists of skills, awards or job history.
+- Certifications: AWS AI Practitioner, AWS Cloud Practitioner, ISTQB Foundation Level. Leave out expired ones.
+- Links: email, LinkedIn, GitHub, Instagram, Facebook. No WhatsApp, because it shows a phone number.
+
+## Build
+
+Details live in one YAML file. A small GitHub Actions job builds the page from it and publishes only the finished site. The build plan is awaiting review.
