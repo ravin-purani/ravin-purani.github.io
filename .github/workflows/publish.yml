@@ -28,6 +28,10 @@ jobs:
       - run: npm ci --ignore-scripts
       - run: npm run build
       - run: npm test
+      - name: Check for private details
+        run: node scripts/check-private.mjs --files
+        env:
+          BLOCKED_WORDS: ${{ secrets.BLOCKED_WORDS }}
       - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: dist

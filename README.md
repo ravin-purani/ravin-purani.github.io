@@ -10,7 +10,7 @@ The personal website of Ravin Purani.
 
 A red cross means nothing was published and the old version is still online. Open the failed run to see what to fix.
 
-**Everything here is public, including old versions.** Never add a phone number, home address, or employer or client names.
+**Everything here is public, including old versions.** Never add a phone number, home address, or employer or client names. A check keeps known private words off the website, but the edit itself is still visible on GitHub.
 
 ## Work on the website on a computer
 
