@@ -27,12 +27,13 @@ Approved by Ravin on 27 December 2026. Do not change the look without asking.
 
 - One page. Warm colours, rounded tiles, Outfit typeface. Name and one line first, photo beside it.
 - Photo background "Chip": the photo sits in a dark chip with circuit lines running out and small moving signals.
-- Sections in order: A little about me, Curious about, Buckspense, Certifications, Away from work, Let’s talk.
-- Colours: page #fdeee5, ink #3b1d12, orange #c4400f, blue #d3e3ef, peach #f9d3be, chip background #f6c3a8.
+- Under the name: a "Say hello" button, then links to LinkedIn, GitHub, Instagram and Facebook. No WhatsApp, because it shows a phone number.
+- Sections in order: A little about me, Curious about, Away from work, Buckspense, Certifications.
+- Text sizes: name, line under it, section headings, and one size for all other text.
+- Colours: page #fdeee5, ink #3b1d12, orange #c4400f, chip background #f6c3a8. Sections in order: #fddbc9, #d2e6f3, #ede3c4, #d2eade, #f9dade; equally light, each used once.
 - Tone: positive, first person, plain words. No CV-style lists of skills, awards or job history.
 - Certifications: AWS AI Practitioner, AWS Cloud Practitioner, ISTQB Foundation Level. Leave out expired ones.
-- Links: email, LinkedIn, GitHub, Instagram, Facebook. No WhatsApp, because it shows a phone number.
 
 ## Build
 
-Details live in one YAML file. A small GitHub Actions job builds the page from it and publishes only the finished site. The build plan is awaiting review.
+Details live in one YAML file. A small GitHub Actions job builds the page from it and publishes only the finished site. "Say hello" opens a contact form (Web3Forms, with a key used only by this site), built before launch. The build plan is awaiting review.
