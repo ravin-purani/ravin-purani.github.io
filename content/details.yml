@@ -1,0 +1,56 @@
+# YOUR DETAILS
+# This is the only file you need to edit. Change the words after each colon.
+#
+# Tips
+# - Keep the spaces at the start of each line as they are.
+# - Put "double quotes" around text that contains a colon or a hash sign.
+# - Everything here is public. No phone number, home address or employer name.
+# - If something is wrong, the website keeps its old version and GitHub shows
+#   a message under the "Actions" tab that says what to fix.
+
+name: Ravin Purani
+
+# The sentence under your name
+line: I enjoy new technology, interesting gadgets and a good conversation.
+
+# Each line that starts with a dash is one paragraph
+about:
+  - I graduated in electrical engineering from L. D. College of Engineering in June 2014 and have been in the software industry since that November.
+  - These days I am a Senior QA Engineer at a multinational IT company. I find problems early and help solve them.
+
+curious_about: Generative AI, and how to get the best out of it.
+
+away_from_work: I travel now and then, and enjoy conversations that give me a new perspective.
+
+project:
+  name: Buckspense
+  text: My expense tracker for Android. It works completely offline. Coming in January 2027.
+  link: https://buckspense.online/
+  link_text: Visit buckspense.online
+
+certifications:
+  - name: AI Practitioner
+    from: AWS
+  - name: Cloud Practitioner
+    from: AWS
+  - name: Foundation Level Tester
+    from: ISTQB
+
+links:
+  - name: LinkedIn
+    address: https://www.linkedin.com/in/ravin-purani/
+  - name: GitHub
+    address: https://github.com/ravin-purani
+  - name: Instagram
+    address: https://www.instagram.com/ravinpurani
+  - name: Facebook
+    address: https://facebook.com/ravinpurani11
+
+# Shown inside the contact form
+email: ravinpurani@gmail.com
+
+# The sentence search engines and link previews show
+search_description: Ravin Purani enjoys new technology, interesting gadgets and a good conversation.
+
+# Web3Forms key for the contact form. Set it once and leave it alone.
+form_key: TODO

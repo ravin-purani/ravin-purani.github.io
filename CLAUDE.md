@@ -36,4 +36,9 @@ Approved by Ravin on 27 December 2026. Do not change the look without asking.
 
 ## Build
 
-Details live in one YAML file. A small GitHub Actions job builds the page from it and publishes only the finished site. "Say hello" opens a contact form (Web3Forms, with a key used only by this site), built before launch. The build plan is awaiting review.
+- `content/details.yml` is the only file Ravin edits. `scripts/build.mjs` checks it and builds `dist/` from `src/`. The one dependency is `yaml`.
+- `.github/workflows/publish.yml` builds and publishes only `dist/` on every push to `main`. A failed build leaves the old site online.
+- "Say hello" opens the contact form, which sends through Web3Forms with a key used only by this site. Without JavaScript it is an email link.
+- The circuit signals stop within 5 seconds for accessibility and play again on hover.
+- Preview with `npm run preview`. Before every push, run `npm test` and `node scripts/check-private.mjs`.
+- Tests use `test/sample-details.yml`, never the live details, so that ordinary edits cannot fail them.

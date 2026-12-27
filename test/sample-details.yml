@@ -1,0 +1,22 @@
+# Made-up details, used only by the tests
+name: Sample Person
+line: A sample line.
+about:
+  - First paragraph.
+  - Second paragraph.
+curious_about: Something new.
+away_from_work: Something calm.
+project:
+  name: Sample Project
+  text: A sample project.
+  link: https://example.org/
+  link_text: Visit the project
+certifications:
+  - name: Sample Certificate
+    from: Sample Body
+links:
+  - name: GitHub
+    address: https://github.com/sample
+email: person@example.org
+search_description: A sample description.
+form_key: 00000000-0000-4000-8000-000000000000
