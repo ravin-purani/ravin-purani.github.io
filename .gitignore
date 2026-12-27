@@ -1,0 +1,14 @@
+# Private: never goes online
+_private/
+CLAUDE.local.md
+.claude/settings.local.json
+.env
+
+# Created by tools
+node_modules/
+test-results/
+playwright-report/
+
+# Windows
+Thumbs.db
+desktop.ini
